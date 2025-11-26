@@ -1,0 +1,233 @@
+header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    background-image: linear-gradient(to left, #ffa07a, #ffffe0);
+    color: #8b4513;
+    background-clip: text;
+    text-align: center;
+    grid-column: 2 / 3; 
+    justify-self: center;
+    margin: 0;
+    flex: 1 1 0;
+    margin: 0;
+    margin-left: 75px;
+}
+
+.end-message {
+    max-width: 400px;
+    margin-right: auto;
+    margin-right: 0;
+    text-align: left;
+    display: block;
+    white-space: pre-line;
+    word-break: break-word;
+    padding: 10px 16px;
+    border-radius: 16px;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.heads {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.submenu {
+    font-size: 70%;
+}
+
+.image-button {
+    flex: 0 0 auto;
+    width: 50px;
+    height: 50px;
+    border: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.icon-button {
+    width: 20px;
+    height: 20px;
+}
+
+body {
+    font-family: 'Times New Roman';
+    font-size: 24px;
+    background-image: linear-gradient(to top, #ffbf7a, #ffffe0);
+    color: #8b4513;
+    height: 100%;
+    background-clip: text;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    min-height: 100vh;
+    text-align: center;
+}
+
+nav {
+background-color: bisque;
+}
+
+.navigation {
+    overflow-y: hidden;
+    background-color: #8b4513;
+    display: flex;
+}
+
+.nav_items {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    margin: 0 auto;
+}
+
+.nav_item {
+    color: #8b4513;
+    padding: 0.5rem 1.25rem;
+    display: flex;
+    text-decoration: none;
+    border: 5px solid #8b4513;
+    min-width: 150px;
+    text-align: center;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.message {
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+    height: 10vh;
+}
+
+.message h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 500;
+    width: auto;
+    text-align: center;
+}
+
+.table-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  max-width: 100%;
+}
+.table-level {
+      min-width: max-content;
+}
+.simple-table {
+  border: 2px solid #8b4513;
+  border-collapse: collapse;
+  border-collapse: collapse;
+}
+.simple-table th, .simple-table td {
+  border: 1px solid #8b4513;
+  padding: 8px;
+  text-align: center;
+}
+.simple-table img, .simple-table svg {
+    width: auto;
+    height: 40px;
+}
+
+.simple-table .icon {
+    width: auto;
+    height: 100px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+    width: 100%;
+    height: 20vh;
+    scrollbar-width: thin;
+    scrollbar-color: #a0744d #f4ece3;
+}
+
+.level-select {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 16px;
+    color: #333;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    appearance: none; 
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+}
+
+select:hover {
+    border-color: #999;
+}
+
+.nice-button {
+    padding: 10px 24px;
+    background: #8b4513;
+    color: hsl(33, 43%, 68%);
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px 0 rgba(79,140,255,0.12);
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.user-table,
+.user-table th,
+.user-table td {
+    border-color: transparent !important; 
+
+}
+.text-table {
+    text-align: left !important;         
+}
+
+progress {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 99%;
+  height: 10px;
+  border-radius: 9px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+progress::-webkit-progress-value {
+    background: #8b4513;
+}
+
+progress::-webkit-progress-bar {
+    background: #ffffe0;
+}
+
+.input {
+    color: #6B4F31;                       
+    background: rgba(245, 222, 179, 0.6); 
+    border: 1.5px solid #c9b797;          
+    border-radius: 6px;                   
+    padding: 4px 8px;
+    transition: border 0.2s, background 0.2s;
+    outline: none;
+    font-size: 15px;
+}
+
+.input:focus {
+    border: 1.5px solid #a08254;
+    background: rgba(245, 222, 179, 0.85);
+}
